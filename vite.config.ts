@@ -1,0 +1,7 @@
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+
+// Konfigurasi Vite: plugin React saja, sisanya default.
+export default defineConfig({
+  plugins: [react()],
+});

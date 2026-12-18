@@ -1,0 +1,21 @@
+# Dependensi & hasil build
+node_modules/
+dist/
+
+# Cache & log
+.vite/
+*.log
+npm-debug.log*
+
+# Environment (jangan pernah commit kunci API)
+.env
+.env.*
+!.env.example
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
+
+# Artefak TypeScript
+*.tsbuildinfo
